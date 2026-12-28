@@ -1,0 +1,25 @@
+{
+  "name": "janamdin-tvt",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "observability": {
+    "enabled": false
+  },
+  "triggers": {
+    "crons": [
+      "* * * * *"
+    ]
+  },
+  "vars": {
+    "GUILD_ID": "YOUR_DISCORD_GUILD_ID",
+    "APPLICATION_ID": "YOUR_DISCORD_APPLICATION_ID"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "janamdin-tvt",
+      "database_id": "REPLACE_AFTER_DATABASE_CREATION"
+    }
+  ]
+}

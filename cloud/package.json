@@ -1,0 +1,11 @@
+{
+  "name": "janamdin-cloud",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "login": "node cli.mjs login --device --browser=false --scopes account:read user:read workers_scripts:write d1:write",
+    "check": "node cli.mjs deploy --dry-run --outdir .wrangler/dry-run",
+    "deploy": "node --env-file=../.env deploy.mjs"
+  },
+  "devDependencies": { "wrangler": "^4.0.0" }
+}
